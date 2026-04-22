@@ -1,0 +1,614 @@
+WARNING 03-01 07:26:43 [registry.py:877] Model architecture Qwen3ASRForConditionalGeneration is already registered, and will be overwritten by the new model class <class 'qwen_asr.core.vllm_backend.qwen3_asr.Qwen3ASRForConditionalGeneration'>.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+======================================================================
+  Qwen3-ASR-0.6B: Production Batch Queue Simulation
+======================================================================
+
+  Loading model...
+  Model loaded. VRAM: 2074 MB
+    simplest-short: 12.1s
+    simple: 29.6s
+    hard: 32.2s
+    hindi: 16.1s
+  Computing ground truth...
+    simplest-short: 35 words
+    simple: 54 words
+    hard: 55 words
+    hindi: 47 words
+
+######################################################################
+  PRODUCTION TEST: 10 sessions x 1 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 10
+  Total audio: 201.7s (3.4min)
+  Avg utterance: 20.2s
+  VRAM before: 2222 MB
+
+  ============================================================
+  RESULTS: 10 sessions x 1 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     38.7s
+    Total audio:        201.7s
+    Throughput:         5.2x real-time
+    Utterances/sec:    0.3
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    1300ms
+    P90:    2786ms
+    P99:    2786ms
+    Max:    2786ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1462ms
+    P50:    3005ms
+    P90:    5990ms
+    P99:    5990ms
+    Max:    5990ms
+
+  Batching:
+    Total batches:     5
+    Avg batch size:    2.0
+    Max batch size:    4
+    Total infer time:  10.6s
+    Avg infer/batch:   2129ms
+
+  Word retention:
+    Total words:       430
+    Matched:           430
+    Retention:         100.0%
+    Mismatches:        NONE
+
+  VRAM peak:           2612 MB
+
+  Sample sessions (first 5):
+    S  0: 1 utts, avg 1796ms, max 1796ms
+    S  1: 1 utts, avg 1580ms, max 1580ms
+    S  2: 1 utts, avg 5990ms, max 5990ms
+    S  3: 1 utts, avg 3008ms, max 3008ms
+    S  4: 1 utts, avg 2743ms, max 2743ms
+
+######################################################################
+  PRODUCTION TEST: 25 sessions x 1 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 25
+  Total audio: 563.2s (9.4min)
+  Avg utterance: 22.5s
+  VRAM before: 2612 MB
+
+  ============================================================
+  RESULTS: 25 sessions x 1 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     41.6s
+    Total audio:        563.2s
+    Throughput:         13.5x real-time
+    Utterances/sec:    0.6
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    958ms
+    P90:    2081ms
+    P99:    2457ms
+    Max:    2457ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1506ms
+    P50:    3034ms
+    P90:    5532ms
+    P99:    5693ms
+    Max:    5693ms
+
+  Batching:
+    Total batches:     8
+    Avg batch size:    3.1
+    Max batch size:    6
+    Total infer time:  17.6s
+    Avg infer/batch:   2201ms
+
+  Word retention:
+    Total words:       1147
+    Matched:           1147
+    Retention:         100.0%
+    Mismatches:        NONE
+
+  VRAM peak:           3832 MB
+
+  Sample sessions (first 5):
+    S  0: 1 utts, avg 1533ms, max 1533ms
+    S  1: 1 utts, avg 2591ms, max 2591ms
+    S  2: 1 utts, avg 4920ms, max 4920ms
+    S  3: 1 utts, avg 5532ms, max 5532ms
+    S  4: 1 utts, avg 1837ms, max 1837ms
+
+######################################################################
+  PRODUCTION TEST: 50 sessions x 1 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 50
+  Total audio: 1209.6s (20.2min)
+  Avg utterance: 24.2s
+  VRAM before: 3832 MB
+
+  ============================================================
+  RESULTS: 50 sessions x 1 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     46.7s
+    Total audio:        1209.6s
+    Throughput:         25.9x real-time
+    Utterances/sec:    1.1
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    1384ms
+    P90:    3840ms
+    P99:    4079ms
+    Max:    4079ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1481ms
+    P50:    4674ms
+    P90:    7170ms
+    P99:    8382ms
+    Max:    8382ms
+
+  Batching:
+    Total batches:     11
+    Avg batch size:    4.5
+    Max batch size:    13
+    Total infer time:  25.7s
+    Avg infer/batch:   2333ms
+
+  Word retention:
+    Total words:       2375
+    Matched:           2373
+    Retention:         99.9%
+    Mismatches:        2
+      S11 simple: missed 1: ['gift?']
+      S48 simple: missed 1: ['gift?']
+
+  VRAM peak:           6726 MB
+
+  Sample sessions (first 5):
+    S  0: 1 utts, avg 2832ms, max 2832ms
+    S  1: 1 utts, avg 2012ms, max 2012ms
+    S  2: 1 utts, avg 5178ms, max 5178ms
+    S  3: 1 utts, avg 6173ms, max 6173ms
+    S  4: 1 utts, avg 2401ms, max 2401ms
+
+######################################################################
+  PRODUCTION TEST: 100 sessions x 1 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 100
+  Total audio: 2393.8s (39.9min)
+  Avg utterance: 23.9s
+  VRAM before: 6726 MB
+
+  ============================================================
+  RESULTS: 100 sessions x 1 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     55.8s
+    Total audio:        2393.8s
+    Throughput:         42.9x real-time
+    Utterances/sec:    1.8
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    1486ms
+    P90:    3742ms
+    P99:    6175ms
+    Max:    6175ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1466ms
+    P50:    5762ms
+    P90:    9607ms
+    P99:    10285ms
+    Max:    10285ms
+
+  Batching:
+    Total batches:     17
+    Avg batch size:    5.9
+    Max batch size:    22
+    Total infer time:  41.9s
+    Avg infer/batch:   2464ms
+
+  Word retention:
+    Total words:       4728
+    Matched:           4714
+    Retention:         99.7%
+    Mismatches:        14
+      S82 simple: missed 1: ['gift?']
+      S18 simple: missed 1: ['gift?']
+      S17 simple: missed 1: ['gift?']
+      S78 simple: missed 1: ['gift?']
+      S21 simple: missed 1: ['gift?']
+
+  VRAM peak:           11634 MB
+
+  Sample sessions (first 5):
+    S  0: 1 utts, avg 1771ms, max 1771ms
+    S  1: 1 utts, avg 1844ms, max 1844ms
+    S  2: 1 utts, avg 6257ms, max 6257ms
+    S  3: 1 utts, avg 8040ms, max 8040ms
+    S  4: 1 utts, avg 2726ms, max 2726ms
+
+######################################################################
+  PRODUCTION TEST: 50 sessions x 2 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 100
+  Total audio: 2297.2s (38.3min)
+  Avg utterance: 23.0s
+  VRAM before: 11634 MB
+
+  ============================================================
+  RESULTS: 50 sessions x 2 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     77.6s
+    Total audio:        2297.2s
+    Throughput:         29.6x real-time
+    Utterances/sec:    1.3
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    1397ms
+    P90:    3473ms
+    P99:    4079ms
+    Max:    4079ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1466ms
+    P50:    5592ms
+    P90:    8848ms
+    P99:    9726ms
+    Max:    9726ms
+
+  Batching:
+    Total batches:     19
+    Avg batch size:    5.3
+    Max batch size:    20
+    Total infer time:  51.6s
+    Avg infer/batch:   2718ms
+
+  Word retention:
+    Total words:       4617
+    Matched:           4609
+    Retention:         99.8%
+    Mismatches:        8
+      S36 simple: missed 1: ['gift?']
+      S5 simple: missed 1: ['gift?']
+      S38 simple: missed 1: ['gift?']
+      S18 simple: missed 1: ['gift?']
+      S28 simple: missed 1: ['gift?']
+
+  VRAM peak:           11634 MB
+
+  Sample sessions (first 5):
+    S  0: 2 utts, avg 3112ms, max 4510ms
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+    S  1: 2 utts, avg 7758ms, max 9726ms
+    S  2: 2 utts, avg 4480ms, max 6897ms
+    S  3: 2 utts, avg 2863ms, max 3114ms
+    S  4: 2 utts, avg 4188ms, max 6855ms
+
+######################################################################
+  PRODUCTION TEST: 100 sessions x 2 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 200
+  Total audio: 4591.8s (76.5min)
+  Avg utterance: 23.0s
+  VRAM before: 11634 MB
+
+  ============================================================
+  RESULTS: 100 sessions x 2 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     83.3s
+    Total audio:        4591.8s
+    Throughput:         55.2x real-time
+    Utterances/sec:    2.4
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    1583ms
+    P90:    6248ms
+    P99:    8775ms
+    Max:    8782ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1458ms
+    P50:    7426ms
+    P90:    13797ms
+    P99:    16379ms
+    Max:    16385ms
+
+  Batching:
+    Total batches:     21
+    Avg batch size:    9.5
+    Max batch size:    32
+    Total infer time:  68.8s
+    Avg infer/batch:   3277ms
+
+  Word retention:
+    Total words:       9258
+    Matched:           9215
+    Retention:         99.5%
+    Mismatches:        43
+      S76 simple: missed 1: ['gift?']
+      S32 simple: missed 1: ['gift?']
+      S54 simple: missed 1: ['gift?']
+      S58 simple: missed 1: ['gift?']
+      S15 simple: missed 1: ['gift?']
+
+  VRAM peak:           15660 MB
+
+  Sample sessions (first 5):
+    S  0: 2 utts, avg 6424ms, max 11220ms
+    S  1: 2 utts, avg 9890ms, max 14557ms
+    S  2: 2 utts, avg 5382ms, max 8380ms
+    S  3: 2 utts, avg 2956ms, max 3012ms
+    S  4: 2 utts, avg 5222ms, max 8981ms
+
+######################################################################
+  PRODUCTION TEST: 100 sessions x 1 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard', 'hindi'], batch_max: 32
+######################################################################
+  Total utterances: 100
+  Total audio: 2165.3s (36.1min)
+  Avg utterance: 21.7s
+  VRAM before: 15660 MB
+
+  ============================================================
+  RESULTS: 100 sessions x 1 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     55.4s
+    Total audio:        2165.3s
+    Throughput:         39.1x real-time
+    Utterances/sec:    1.8
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    3459ms
+    P90:    7305ms
+    P99:    8705ms
+    Max:    8705ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1471ms
+    P50:    10528ms
+    P90:    15257ms
+    P99:    16829ms
+    Max:    16829ms
+
+  Batching:
+    Total batches:     9
+    Avg batch size:    11.1
+    Max batch size:    28
+    Total infer time:  42.1s
+    Avg infer/batch:   4675ms
+
+  Word retention:
+    Total words:       4683
+    Matched:           4589
+    Retention:         98.0%
+    Mismatches:        28
+      S70 hindi: missed 23: ['Hello,', 'Mike', 'भाई,', 'हूँ,', 'है?']
+      S91 hindi: missed 23: ['Hello,', 'Mike', 'भाई,', 'हूँ,', 'है?']
+      S14 hindi: missed 23: ['Hello,', 'Mike', 'भाई,', 'हूँ,', 'है?']
+      S5 simple: missed 1: ['gift?']
+      S22 simple: missed 1: ['gift?']
+
+  VRAM peak:           15660 MB
+
+  Sample sessions (first 5):
+    S  0: 1 utts, avg 10062ms, max 10062ms
+    S  1: 1 utts, avg 11498ms, max 11498ms
+    S  2: 1 utts, avg 2193ms, max 2193ms
+    S  3: 1 utts, avg 9501ms, max 9501ms
+    S  4: 1 utts, avg 10790ms, max 10790ms
+
+######################################################################
+  PRODUCTION TEST: 200 sessions x 1 utterances
+  Audio pool: ['simplest-short', 'simple', 'hard'], batch_max: 32
+######################################################################
+  Total utterances: 200
+  Total audio: 4727.2s (78.8min)
+  Avg utterance: 23.6s
+  VRAM before: 15660 MB
+
+  ============================================================
+  RESULTS: 200 sessions x 1 utterances
+  ============================================================
+
+  Timing:
+    Test wall time:     68.2s
+    Total audio:        4727.2s
+    Throughput:         69.3x real-time
+    Utterances/sec:    2.9
+
+  Queue wait (enqueue -> batch start):
+    Min:    0ms
+    P50:    2641ms
+    P90:    11318ms
+    P99:    13338ms
+    Max:    13422ms
+
+  End-to-end latency (VAD endpoint -> transcript):
+    Min:    1508ms
+    P50:    11254ms
+    P90:    19454ms
+    P99:    21263ms
+    Max:    21348ms
+
+  Batching:
+    Total batches:     17
+    Avg batch size:    11.8
+    Max batch size:    32
+    Total infer time:  55.6s
+    Avg infer/batch:   3274ms
+
+  Word retention:
+    Total words:       9396
+    Matched:           9332
+    Retention:         99.3%
+    Mismatches:        64
+      S180 simple: missed 1: ['gift?']
+      S133 simple: missed 1: ['gift?']
+      S22 simple: missed 1: ['gift?']
+      S82 simple: missed 1: ['gift?']
+      S171 simple: missed 1: ['gift?']
+
+  VRAM peak:           15660 MB
+
+  Sample sessions (first 5):
+    S  0: 1 utts, avg 3125ms, max 3125ms
+    S  1: 1 utts, avg 2684ms, max 2684ms
+    S  2: 1 utts, avg 14879ms, max 14879ms
+    S  3: 1 utts, avg 8660ms, max 8660ms
+    S  4: 1 utts, avg 4393ms, max 4393ms
+
+
+======================================================================
+  FINAL SUMMARY
+======================================================================
+
+  Sessions   Utts         Wall    Audio     Thru      P50      P99      Max    Words   VRAM
+  ---------- -------- -------- -------- -------- -------- -------- -------- -------- ------
+  10         10          38.7s     202s     5.2x    3005ms    5990ms    5990ms   100.0%  2612M
+  25         25          41.6s     563s    13.5x    3034ms    5693ms    5693ms   100.0%  3832M
+  50         50          46.7s    1210s    25.9x    4674ms    8382ms    8382ms    99.9%  6726M
+  100        100         55.8s    2394s    42.9x    5762ms   10285ms   10285ms    99.7% 11634M
+  50         100         77.6s    2297s    29.6x    5592ms    9726ms    9726ms    99.8% 11634M
+  100        200         83.3s    4592s    55.2x    7426ms   16379ms   16385ms    99.5% 15660M
+  100        100         55.4s    2165s    39.1x   10528ms   16829ms   16829ms    98.0% 15660M
+  200        200         68.2s    4727s    69.3x   11254ms   21263ms   21348ms    99.3% 15660M
+
+  Final VRAM: 15660 MB

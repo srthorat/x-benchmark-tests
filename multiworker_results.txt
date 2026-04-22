@@ -1,0 +1,599 @@
+======================================================================
+  Qwen3-ASR-0.6B: Multi-Worker Real-Time Benchmark
+======================================================================
+  GPU VRAM: 0 MB used (before loading)
+
+======================================================================
+  TEST 1: Single worker baseline
+======================================================================
+
+######################################################################
+  MULTI-WORKER TEST: 1 workers, 2.0s chunks
+######################################################################
+
+  Loading 1 model instance(s)...
+WARNING 03-01 07:04:03 [registry.py:877] Model architecture Qwen3ASRForConditionalGeneration is already registered, and will be overwritten by the new model class <class 'qwen_asr.core.vllm_backend.qwen3_asr.Qwen3ASRForConditionalGeneration'>.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+  Model 1/1 loaded (10.4s). VRAM: 2074 MB
+
+  All models loaded. Total VRAM: 2074 MB
+  [W1] Ready: simplest-short (12.1s, 35 words)
+  [W1] chunk  1 | audio=  2.0s | wall=  2.3s | infer=0.342s | lag=+0.34s | OK
+  [W1] chunk  2 | audio=  4.0s | wall=  4.6s | infer=0.585s | lag=+0.59s | OK
+  [W1] chunk  3 | audio=  6.0s | wall=  6.8s | infer=0.839s | lag=+0.84s | OK
+  [W1] chunk  4 | audio=  8.0s | wall=  9.0s | infer=1.039s | lag=+1.04s | OK
+  [W1] chunk  5 | audio= 10.0s | wall= 11.3s | infer=1.286s | lag=+1.29s | OK
+  [W1] chunk  6 | audio= 12.0s | wall= 13.5s | infer=1.475s | lag=+1.48s | OK
+  [W1] chunk  7 | audio= 12.1s | wall= 14.9s | infer=1.463s | lag=+2.82s | BEHIND
+
+  ============================================================
+  MULTI-WORKER RESULTS: 1 workers
+  ============================================================
+  Total elapsed: 16.4s
+  Peak VRAM: 2086 MB
+
+  Worker   File               Duration     Wall   MaxLag   RT?        Words
+  -------- ------------------ -------- -------- -------- ----- ------------
+  W1      simplest-short        12.1s    14.9s   +2.82s    NO 35/35 (100%)
+
+  Worst lag:           +2.82s
+  All real-time:       NO
+  Overall retention:   100.0% (35/35)
+  VRAM after load:     2074 MB
+  VRAM peak:           2086 MB
+
+======================================================================
+  TEST 2: 2 workers, 2 streams
+======================================================================
+
+######################################################################
+  MULTI-WORKER TEST: 2 workers, 2.0s chunks
+######################################################################
+
+  Loading 2 model instance(s)...
+  Model 1/2 loaded (3.0s). VRAM: 2106 MB
+  Model 2/2 loaded (3.0s). VRAM: 3610 MB
+
+  All models loaded. Total VRAM: 3610 MB
+  [W1] Ready: simplest-short (12.1s, 35 words)
+  [W2] Ready: simple (29.6s, 54 words)
+  [W1] chunk  1 | audio=  2.0s | wall=  2.7s | infer=0.700s | lag=+0.70s | OK
+  [W2] chunk  1 | audio=  2.0s | wall=  2.7s | infer=0.700s | lag=+0.70s | OK
+  [W2] chunk  2 | audio=  4.0s | wall=  5.0s | infer=0.965s | lag=+0.97s | OK
+  [W1] chunk  2 | audio=  4.0s | wall=  5.1s | infer=1.080s | lag=+1.08s | OK
+  [W2] chunk  3 | audio=  6.0s | wall=  7.2s | infer=1.242s | lag=+1.24s | OK
+  [W1] chunk  3 | audio=  6.0s | wall=  7.5s | infer=1.476s | lag=+1.48s | OK
+  [W2] chunk  4 | audio=  8.0s | wall=  9.7s | infer=1.663s | lag=+1.66s | OK
+  [W1] chunk  4 | audio=  8.0s | wall=  9.9s | infer=1.892s | lag=+1.89s | OK
+  [W2] chunk  5 | audio= 10.0s | wall= 11.9s | infer=1.922s | lag=+1.92s | OK
+  [W1] chunk  5 | audio= 10.0s | wall= 12.5s | infer=2.501s | lag=+2.50s | BEHIND
+  [W2] chunk  6 | audio= 12.0s | wall= 14.2s | infer=2.202s | lag=+2.20s | BEHIND
+  [W1] chunk  6 | audio= 12.0s | wall= 15.4s | infer=2.924s | lag=+3.43s | BEHIND
+  [W2] chunk  7 | audio= 14.0s | wall= 16.5s | infer=2.293s | lag=+2.50s | BEHIND
+  [W1] chunk  7 | audio= 12.1s | wall= 18.4s | infer=2.971s | lag=+6.28s | BEHIND
+  [W2] chunk  8 | audio= 16.0s | wall= 18.7s | infer=2.245s | lag=+2.74s | BEHIND
+  [W2] chunk  9 | audio= 18.0s | wall= 20.1s | infer=1.382s | lag=+2.12s | BEHIND
+  [W2] chunk 10 | audio= 20.0s | wall= 21.6s | infer=1.490s | lag=+1.61s | OK
+  [W2] chunk 11 | audio= 22.0s | wall= 23.6s | infer=1.584s | lag=+1.58s | OK
+  [W2] chunk 12 | audio= 24.0s | wall= 25.8s | infer=1.776s | lag=+1.78s | OK
+  [W2] chunk 13 | audio= 26.0s | wall= 27.9s | infer=1.896s | lag=+1.90s | OK
+  [W2] chunk 14 | audio= 28.0s | wall= 30.0s | infer=2.003s | lag=+2.00s | BEHIND
+  [W2] chunk 15 | audio= 29.6s | wall= 32.1s | infer=2.115s | lag=+2.56s | BEHIND
+
+  ============================================================
+  MULTI-WORKER RESULTS: 2 workers
+  ============================================================
+  Total elapsed: 35.7s
+  Peak VRAM: 3804 MB
+
+  Worker   File               Duration     Wall   MaxLag   RT?        Words
+  -------- ------------------ -------- -------- -------- ----- ------------
+  W1      simplest-short        12.1s    18.4s   +6.28s    NO 35/35 (100%)
+  W2      simple                29.6s    32.1s   +2.74s    NO 54/54 (100%)
+
+  Worst lag:           +6.28s
+  All real-time:       NO
+  Overall retention:   100.0% (89/89)
+  VRAM after load:     3610 MB
+  VRAM peak:           3804 MB
+
+======================================================================
+  TEST 3: 3 workers, 3 streams
+======================================================================
+
+######################################################################
+  MULTI-WORKER TEST: 3 workers, 2.0s chunks
+######################################################################
+
+  Loading 3 model instance(s)...
+  Model 1/3 loaded (3.0s). VRAM: 3620 MB
+  Model 2/3 loaded (3.0s). VRAM: 3622 MB
+  Model 3/3 loaded (2.9s). VRAM: 5128 MB
+
+  All models loaded. Total VRAM: 5128 MB
+  [W1] Ready: simplest-short (12.1s, 35 words)
+  [W2] Ready: simple (29.6s, 54 words)
+  [W3] Ready: hard (32.2s, 55 words)
+  [W2] chunk  1 | audio=  2.0s | wall=  3.1s | infer=1.120s | lag=+1.12s | OK
+  [W1] chunk  1 | audio=  2.0s | wall=  3.1s | infer=1.121s | lag=+1.12s | OK
+  [W3] chunk  1 | audio=  2.0s | wall=  3.2s | infer=1.172s | lag=+1.17s | OK
+  [W2] chunk  2 | audio=  4.0s | wall=  5.6s | infer=1.645s | lag=+1.65s | OK
+  [W1] chunk  2 | audio=  4.0s | wall=  5.9s | infer=1.866s | lag=+1.87s | OK
+  [W3] chunk  2 | audio=  4.0s | wall=  6.0s | infer=2.016s | lag=+2.02s | BEHIND
+  [W2] chunk  3 | audio=  6.0s | wall=  8.1s | infer=2.139s | lag=+2.14s | BEHIND
+  [W1] chunk  3 | audio=  6.0s | wall=  9.0s | infer=2.960s | lag=+2.96s | BEHIND
+  [W3] chunk  3 | audio=  6.0s | wall=  9.2s | infer=3.157s | lag=+3.17s | BEHIND
+  [W2] chunk  4 | audio=  8.0s | wall= 11.1s | infer=2.931s | lag=+3.07s | BEHIND
+  [W1] chunk  4 | audio=  8.0s | wall= 12.6s | infer=3.637s | lag=+4.60s | BEHIND
+  [W3] chunk  4 | audio=  8.0s | wall= 13.2s | infer=4.029s | lag=+5.20s | BEHIND
+  [W2] chunk  5 | audio= 10.0s | wall= 14.4s | infer=3.376s | lag=+4.45s | BEHIND
+  [W1] chunk  5 | audio= 10.0s | wall= 17.2s | infer=4.561s | lag=+7.16s | BEHIND
+  [W3] chunk  5 | audio= 10.0s | wall= 17.6s | infer=4.355s | lag=+7.56s | BEHIND
+  [W2] chunk  6 | audio= 12.0s | wall= 18.3s | infer=3.901s | lag=+6.35s | BEHIND
+  [W3] chunk  6 | audio= 12.0s | wall= 21.8s | infer=4.235s | lag=+9.79s | BEHIND
+  [W1] chunk  6 | audio= 12.0s | wall= 22.1s | infer=4.985s | lag=+10.14s | BEHIND
+  [W2] chunk  7 | audio= 14.0s | wall= 22.2s | infer=3.884s | lag=+8.23s | BEHIND
+  [W2] chunk  8 | audio= 16.0s | wall= 26.7s | infer=4.478s | lag=+10.71s | BEHIND
+  [W1] chunk  7 | audio= 12.1s | wall= 27.3s | infer=5.171s | lag=+15.20s | BEHIND
+  [W3] chunk  7 | audio= 14.0s | wall= 27.4s | infer=5.625s | lag=+13.42s | BEHIND
+  [W2] chunk  9 | audio= 18.0s | wall= 29.8s | infer=3.131s | lag=+11.84s | BEHIND
+  [W3] chunk  8 | audio= 16.0s | wall= 30.9s | infer=3.447s | lag=+14.87s | BEHIND
+  [W2] chunk 10 | audio= 20.0s | wall= 32.8s | infer=2.974s | lag=+12.82s | BEHIND
+  [W3] chunk  9 | audio= 18.0s | wall= 34.9s | infer=4.029s | lag=+16.90s | BEHIND
+  [W2] chunk 11 | audio= 22.0s | wall= 36.0s | infer=3.193s | lag=+14.01s | BEHIND
+  [W3] chunk 10 | audio= 20.0s | wall= 39.3s | infer=4.400s | lag=+19.30s | BEHIND
+  [W2] chunk 12 | audio= 24.0s | wall= 39.6s | infer=3.616s | lag=+15.62s | BEHIND
+  [W2] chunk 13 | audio= 26.0s | wall= 43.4s | infer=3.783s | lag=+17.41s | BEHIND
+  [W3] chunk 11 | audio= 22.0s | wall= 43.9s | infer=4.565s | lag=+21.86s | BEHIND
+  [W2] chunk 14 | audio= 28.0s | wall= 47.5s | infer=4.116s | lag=+19.52s | BEHIND
+  [W3] chunk 12 | audio= 24.0s | wall= 49.1s | infer=5.258s | lag=+25.12s | BEHIND
+  [W2] chunk 15 | audio= 29.6s | wall= 51.8s | infer=4.280s | lag=+22.25s | BEHIND
+  [W3] chunk 13 | audio= 26.0s | wall= 53.2s | infer=4.097s | lag=+27.22s | BEHIND
+  [W3] chunk 14 | audio= 28.0s | wall= 56.1s | infer=2.883s | lag=+28.10s | BEHIND
+  [W3] chunk 15 | audio= 30.0s | wall= 59.3s | infer=3.154s | lag=+29.25s | BEHIND
+  [W3] chunk 16 | audio= 32.0s | wall= 62.5s | infer=3.200s | lag=+30.46s | BEHIND
+  [W3] chunk 17 | audio= 32.2s | wall= 65.5s | infer=3.041s | lag=+33.26s | BEHIND
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+
+  ============================================================
+  MULTI-WORKER RESULTS: 3 workers
+  ============================================================
+  Total elapsed: 72.8s
+  Peak VRAM: 5398 MB
+
+  Worker   File               Duration     Wall   MaxLag   RT?        Words
+  -------- ------------------ -------- -------- -------- ----- ------------
+  W1      simplest-short        12.1s    27.3s  +15.20s    NO 35/35 (100%)
+  W2      simple                29.6s    51.8s  +22.25s    NO 54/54 (100%)
+  W3      hard                  32.2s    65.5s  +33.26s    NO 55/55 (100%)
+
+  Worst lag:           +33.26s
+  All real-time:       NO
+  Overall retention:   100.0% (144/144)
+  VRAM after load:     5128 MB
+  VRAM peak:           5398 MB
+
+======================================================================
+  TEST 4: 4 workers, 4 streams (3 EN + 1 HI)
+======================================================================
+
+######################################################################
+  MULTI-WORKER TEST: 4 workers, 2.0s chunks
+######################################################################
+
+  Loading 4 model instance(s)...
+  Model 1/4 loaded (2.9s). VRAM: 5140 MB
+  Model 2/4 loaded (3.0s). VRAM: 5140 MB
+  Model 3/4 loaded (2.9s). VRAM: 5160 MB
+  Model 4/4 loaded (2.9s). VRAM: 6652 MB
+
+  All models loaded. Total VRAM: 6652 MB
+  [W1] Ready: simplest-short (12.1s, 35 words)
+  [W2] Ready: simple (29.6s, 54 words)
+  [W3] Ready: hard (32.2s, 55 words)
+  [W4] Ready: hindi (16.1s, 47 words)
+  [W2] chunk  1 | audio=  2.0s | wall=  4.2s | infer=2.198s | lag=+2.20s | BEHIND
+  [W1] chunk  1 | audio=  2.0s | wall=  4.2s | infer=2.220s | lag=+2.22s | BEHIND
+  [W4] chunk  1 | audio=  2.0s | wall=  4.5s | infer=2.531s | lag=+2.53s | BEHIND
+  [W3] chunk  1 | audio=  2.0s | wall=  4.6s | infer=2.638s | lag=+2.64s | BEHIND
+  [W2] chunk  2 | audio=  4.0s | wall=  7.5s | infer=3.322s | lag=+3.52s | BEHIND
+  [W1] chunk  2 | audio=  4.0s | wall=  8.2s | infer=3.984s | lag=+4.21s | BEHIND
+  [W3] chunk  2 | audio=  4.0s | wall=  9.5s | infer=4.823s | lag=+5.46s | BEHIND
+  [W2] chunk  3 | audio=  6.0s | wall= 12.0s | infer=4.490s | lag=+6.01s | BEHIND
+  [W1] chunk  3 | audio=  6.0s | wall= 14.0s | infer=5.751s | lag=+7.96s | BEHIND
+  [W4] chunk  2 | audio=  4.0s | wall= 15.6s | infer=11.040s | lag=+11.57s | BEHIND
+  [W3] chunk  3 | audio=  6.0s | wall= 15.7s | infer=6.213s | lag=+9.68s | BEHIND
+  [W2] chunk  4 | audio=  8.0s | wall= 17.8s | infer=5.754s | lag=+9.77s | BEHIND
+  [W1] chunk  4 | audio=  8.0s | wall= 21.0s | infer=7.023s | lag=+12.98s | BEHIND
+  [W3] chunk  4 | audio=  8.0s | wall= 23.6s | infer=7.910s | lag=+15.59s | BEHIND
+  [W2] chunk  5 | audio= 10.0s | wall= 24.7s | infer=6.917s | lag=+14.68s | BEHIND
+  [W1] chunk  5 | audio= 10.0s | wall= 29.8s | infer=8.849s | lag=+19.83s | BEHIND
+  [W4] chunk  3 | audio=  6.0s | wall= 30.9s | infer=15.318s | lag=+24.89s | BEHIND
+  [W3] chunk  5 | audio= 10.0s | wall= 32.2s | infer=8.598s | lag=+22.19s | BEHIND
+  [W2] chunk  6 | audio= 12.0s | wall= 32.2s | infer=7.544s | lag=+20.23s | BEHIND
+  [W1] chunk  6 | audio= 12.0s | wall= 39.4s | infer=9.616s | lag=+27.45s | BEHIND
+  [W2] chunk  7 | audio= 14.0s | wall= 39.8s | infer=7.542s | lag=+25.77s | BEHIND
+  [W3] chunk  6 | audio= 12.0s | wall= 40.4s | infer=8.257s | lag=+28.44s | BEHIND
+  [W2] chunk  8 | audio= 16.0s | wall= 48.0s | infer=8.253s | lag=+32.02s | BEHIND
+  [W1] chunk  7 | audio= 12.1s | wall= 49.2s | infer=9.726s | lag=+37.05s | BEHIND
+  [W3] chunk  7 | audio= 14.0s | wall= 50.2s | infer=9.726s | lag=+36.17s | BEHIND
+  [W4] chunk  4 | audio=  8.0s | wall= 51.5s | infer=20.598s | lag=+43.49s | BEHIND
+  [W2] chunk  9 | audio= 18.0s | wall= 53.4s | infer=5.384s | lag=+35.41s | BEHIND
+  [W3] chunk  8 | audio= 16.0s | wall= 55.9s | infer=5.724s | lag=+39.89s | BEHIND
+  [W2] chunk 10 | audio= 20.0s | wall= 58.5s | infer=5.082s | lag=+38.49s | BEHIND
+  [W3] chunk  9 | audio= 18.0s | wall= 62.7s | infer=6.825s | lag=+44.72s | BEHIND
+  [W2] chunk 11 | audio= 22.0s | wall= 63.9s | infer=5.426s | lag=+41.92s | BEHIND
+  [W4] chunk  5 | audio= 10.0s | wall= 66.1s | infer=14.568s | lag=+56.06s | BEHIND
+  [W2] chunk 12 | audio= 24.0s | wall= 70.2s | infer=6.234s | lag=+46.15s | BEHIND
+  [W3] chunk 10 | audio= 20.0s | wall= 70.2s | infer=7.509s | lag=+50.23s | BEHIND
+  [W2] chunk 13 | audio= 26.0s | wall= 76.7s | infer=6.597s | lag=+50.75s | BEHIND
+  [W3] chunk 11 | audio= 22.0s | wall= 78.1s | infer=7.865s | lag=+56.09s | BEHIND
+  [W4] chunk  6 | audio= 12.0s | wall= 82.6s | infer=16.542s | lag=+70.60s | BEHIND
+  [W2] chunk 14 | audio= 28.0s | wall= 83.8s | infer=7.046s | lag=+55.79s | BEHIND
+  [W3] chunk 12 | audio= 24.0s | wall= 87.0s | infer=8.916s | lag=+63.01s | BEHIND
+  [W2] chunk 15 | audio= 29.6s | wall= 91.0s | infer=7.243s | lag=+61.48s | BEHIND
+  [W3] chunk 13 | audio= 26.0s | wall= 94.2s | infer=7.160s | lag=+68.17s | BEHIND
+  [W4] chunk  7 | audio= 14.0s | wall= 96.7s | infer=14.101s | lag=+82.70s | BEHIND
+  [W3] chunk 14 | audio= 28.0s | wall= 99.9s | infer=5.732s | lag=+71.90s | BEHIND
+  [W3] chunk 15 | audio= 30.0s | wall=106.3s | infer=6.351s | lag=+76.25s | BEHIND
+  [W4] chunk  8 | audio= 16.0s | wall=107.0s | infer=10.292s | lag=+90.99s | BEHIND
+  [W3] chunk 16 | audio= 32.0s | wall=112.8s | infer=6.509s | lag=+80.76s | BEHIND
+  [W4] chunk  9 | audio= 16.1s | wall=117.3s | infer=10.333s | lag=+101.26s | BEHIND
+  [W3] chunk 17 | audio= 32.2s | wall=118.1s | infer=5.323s | lag=+85.85s | BEHIND
+
+  ============================================================
+  MULTI-WORKER RESULTS: 4 workers
+  ============================================================
+  Total elapsed: 134.4s
+  Peak VRAM: 6956 MB
+
+  Worker   File               Duration     Wall   MaxLag   RT?        Words
+  -------- ------------------ -------- -------- -------- ----- ------------
+  W1      simplest-short        12.1s    49.2s  +37.05s    NO 35/35 (100%)
+  W2      simple                29.6s    91.0s  +61.48s    NO 54/54 (100%)
+  W3      hard                  32.2s   118.1s  +85.85s    NO 55/55 (100%)
+  W4      hindi                 16.1s   117.3s +101.26s    NO 47/47 (100%)
+
+  Worst lag:           +101.26s
+  All real-time:       NO
+  Overall retention:   100.0% (191/191)
+  VRAM after load:     6652 MB
+  VRAM peak:           6956 MB
+
+======================================================================
+  TEST 5: 2 workers, 5s chunks
+======================================================================
+
+######################################################################
+  MULTI-WORKER TEST: 2 workers, 5.0s chunks
+######################################################################
+
+  Loading 2 model instance(s)...
+  Model 1/2 loaded (2.9s). VRAM: 6786 MB
+  Model 2/2 loaded (2.9s). VRAM: 6786 MB
+
+  All models loaded. Total VRAM: 6786 MB
+  [W1] Ready: simple (29.6s, 54 words)
+  [W2] Ready: hard (32.2s, 55 words)
+  [W1] chunk  1 | audio=  5.0s | wall=  6.2s | infer=1.192s | lag=+1.20s | OK
+  [W2] chunk  1 | audio=  5.0s | wall=  6.3s | infer=1.333s | lag=+1.34s | OK
+  [W1] chunk  2 | audio= 10.0s | wall= 12.0s | infer=1.960s | lag=+1.96s | OK
+  [W2] chunk  2 | audio= 10.0s | wall= 12.2s | infer=2.221s | lag=+2.22s | OK
+  [W1] chunk  3 | audio= 15.0s | wall= 17.5s | infer=2.519s | lag=+2.52s | OK
+  [W2] chunk  3 | audio= 15.0s | wall= 18.1s | infer=3.102s | lag=+3.10s | OK
+  [W1] chunk  4 | audio= 20.0s | wall= 23.1s | infer=3.078s | lag=+3.08s | OK
+  [W2] chunk  4 | audio= 20.0s | wall= 23.7s | infer=3.732s | lag=+3.73s | OK
+  [W1] chunk  5 | audio= 25.0s | wall= 28.8s | infer=3.776s | lag=+3.78s | OK
+  [W2] chunk  5 | audio= 25.0s | wall= 29.6s | infer=4.553s | lag=+4.55s | OK
+  [W1] chunk  6 | audio= 29.6s | wall= 33.3s | infer=3.769s | lag=+3.77s | OK
+  [W2] chunk  6 | audio= 30.0s | wall= 34.8s | infer=4.829s | lag=+4.83s | OK
+  [W2] chunk  7 | audio= 32.2s | wall= 37.9s | infer=3.071s | lag=+5.66s | BEHIND
+
+  ============================================================
+  MULTI-WORKER RESULTS: 2 workers
+  ============================================================
+  Total elapsed: 43.1s
+  Peak VRAM: 6896 MB
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:151645 for open-end generation.
+
+  Worker   File               Duration     Wall   MaxLag   RT?        Words
+  -------- ------------------ -------- -------- -------- ----- ------------
+  W1      simple                29.6s    33.3s   +3.78s   YES 54/54 (100%)
+  W2      hard                  32.2s    37.9s   +5.66s    NO 55/55 (100%)
+
+  Worst lag:           +5.66s
+  All real-time:       NO
+  Overall retention:   100.0% (109/109)
+  VRAM after load:     6786 MB
+  VRAM peak:           6896 MB
+
+======================================================================
+  TEST 6: 3 workers, 5s chunks
+======================================================================
+
+######################################################################
+  MULTI-WORKER TEST: 3 workers, 5.0s chunks
+######################################################################
+
+  Loading 3 model instance(s)...
+  Model 1/3 loaded (2.9s). VRAM: 5796 MB
+  Model 2/3 loaded (2.9s). VRAM: 5796 MB
+  Model 3/3 loaded (3.0s). VRAM: 5798 MB
+
+  All models loaded. Total VRAM: 5798 MB
+  [W1] Ready: simplest-short (12.1s, 35 words)
+  [W2] Ready: simple (29.6s, 54 words)
+  [W3] Ready: hard (32.2s, 55 words)
+  [W2] chunk  1 | audio=  5.0s | wall=  7.1s | infer=2.057s | lag=+2.06s | OK
+  [W3] chunk  1 | audio=  5.0s | wall=  7.3s | infer=2.294s | lag=+2.30s | OK
+  [W1] chunk  1 | audio=  5.0s | wall=  7.3s | infer=2.344s | lag=+2.35s | OK
+  [W2] chunk  2 | audio= 10.0s | wall= 13.4s | infer=3.351s | lag=+3.35s | OK
+  [W3] chunk  2 | audio= 10.0s | wall= 13.9s | infer=3.856s | lag=+3.86s | OK
+  [W1] chunk  2 | audio= 10.0s | wall= 13.9s | infer=3.915s | lag=+3.92s | OK
+  [W1] chunk  3 | audio= 12.1s | wall= 16.4s | infer=2.449s | lag=+4.25s | OK
+  [W2] chunk  3 | audio= 15.0s | wall= 18.0s | infer=3.046s | lag=+3.05s | OK
+  [W3] chunk  3 | audio= 15.0s | wall= 18.6s | infer=3.625s | lag=+3.63s | OK
+  [W2] chunk  4 | audio= 20.0s | wall= 23.1s | infer=3.057s | lag=+3.06s | OK
+  [W3] chunk  4 | audio= 20.0s | wall= 23.7s | infer=3.709s | lag=+3.71s | OK
+  [W2] chunk  5 | audio= 25.0s | wall= 28.8s | infer=3.797s | lag=+3.80s | OK
+  [W3] chunk  5 | audio= 25.0s | wall= 29.6s | infer=4.583s | lag=+4.59s | OK
+  [W2] chunk  6 | audio= 29.6s | wall= 33.4s | infer=3.838s | lag=+3.84s | OK
+  [W3] chunk  6 | audio= 30.0s | wall= 34.8s | infer=4.842s | lag=+4.84s | OK
+  [W3] chunk  7 | audio= 32.2s | wall= 37.9s | infer=3.045s | lag=+5.65s | BEHIND
+
+  ============================================================
+  MULTI-WORKER RESULTS: 3 workers
+  ============================================================
+  Total elapsed: 45.2s
+  Peak VRAM: 5926 MB
+
+  Worker   File               Duration     Wall   MaxLag   RT?        Words
+  -------- ------------------ -------- -------- -------- ----- ------------
+  W1      simplest-short        12.1s    16.4s   +4.25s   YES 35/35 (100%)
+  W2      simple                29.6s    33.4s   +3.84s   YES 54/54 (100%)
+  W3      hard                  32.2s    37.9s   +5.65s    NO 55/55 (100%)
+
+  Worst lag:           +5.65s
+  All real-time:       NO
+  Overall retention:   100.0% (144/144)
+  VRAM after load:     5798 MB
+  VRAM peak:           5926 MB
+
+======================================================================
+  TEST 7: 1 worker handling 3 streams SEQUENTIALLY (for comparison)
+======================================================================
+  Model loaded. VRAM: 5796 MB
+
+  Running 3 streams sequentially on 1 model...
+  simplest-short: wall=15.0s, maxLag=+2.88s, RT=NO, words=35/35 (100%)
+  simple: wall=32.3s, maxLag=+2.70s, RT=NO, words=54/54 (100%)
+  hard: wall=42.6s, maxLag=+10.40s, RT=NO, words=55/55 (100%)
+
+  Sequential total wall: 89.9s (streams run one-after-another)
+  Worst lag: +10.40s
+
+
+======================================================================
+  FINAL SUMMARY
+======================================================================
+  Single worker:     1 model instance handles streams one at a time
+  Multi-worker:      N model instances, each handles 1 stream in parallel
+  Key question:      Does GPU parallelism help, or do workers contend?
+
+  Final VRAM: 3348 MB
